@@ -1,0 +1,8 @@
+{
+  "kind": "change",
+  "new_total": "700",
+  "net_received": "400",
+  "in_transit": "100",
+  "supplier_quantity": "300",
+  "supplier_basis": "remaining_to_ship"
+}

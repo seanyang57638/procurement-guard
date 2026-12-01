@@ -1,0 +1,4 @@
+interface:
+  display_name: "采购全流程防错助手"
+  short_description: "从请购、下单、供应商回签到月结，核对容易遗漏的单据差异和原始依据"
+  default_prompt: "请用 $procurement-guard 核对这些采购单据，列出有依据的差异、待确认项和下一步要问的问题。"
